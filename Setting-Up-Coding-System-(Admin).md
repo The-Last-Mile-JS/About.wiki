@@ -4,6 +4,10 @@ To set up the coding system, the three main steps are:
 - [activating the Git update hook for checking students' submitted codes](#updatehook).
 - [setting up backend code checker and folders that contain test cases](#testcasesfolder).
 
+After setting up the coding system, the admin needs to:
+- [put questions into the Git repository]
+- [create test cases for the questions in the backend and the downloadable code runner]
+
 <a name="gitserver"></a>
 ## Setting up the Git Server 
 Assuming that you want to host the Git repository of coding problems on a server called *servername* that you have ssh access to, and you want to store the repo under the *Desktop/git_server* directory.
@@ -32,6 +36,7 @@ $ mkdir unit_tests # all the unit tests are put into this folder
 ```
 
 ---
+# Files in the Git Server
 The final _git_server_ folder will have the following structure (only important subfolders or files are shown)
 ```
 /git_server
@@ -50,4 +55,5 @@ The final _git_server_ folder will have the following structure (only important 
     |____packed-refs
     |____/refs
     |____/unit_tests
+         |____ # future test cases
 ```
