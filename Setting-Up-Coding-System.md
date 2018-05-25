@@ -32,7 +32,7 @@ $ mkdir unit_tests # all the unit tests are put into this folder
 ```
 
 ---
-The final git_server folder will have the following structure (only important subfolders or files are shown)
+The final _git_server_ folder will have the following structure (only important subfolders or files are shown)
 ```
 /git_server
 |___/Problems-Submissions.git
