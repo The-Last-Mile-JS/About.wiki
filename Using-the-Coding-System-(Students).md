@@ -23,7 +23,7 @@ The student fetches his branch and merges his branch with `master` branch to upd
 ```bash
 $ git clone username@servername:Desktop/git_server/Problems-Submissions.git
 $ cd Problems-Submissions
-$ git fetch origin NAME # fetching personal branch that contains previously submitted solution
+$ git fetch origin NAME # fetching personal branch that contains previously submitted solutions
 $ git checkout NAME # switching to the personal branch
 $ git merge master # include new problems pushed by the instructor
 
@@ -49,4 +49,22 @@ Underneath the *Problems* folder, the subfolders are the topics of the questions
                      |_____problem.js
               |_____\subtraction
               |_____...
+       |_____\Recursion
        |_____...
+```
+
+### Answering the Problems
+- Do not remove the first line of the comment of the file.
+- Do not remove the `module.export` object, which is necessary for code-checking.
+- Follow the instruction in the *problem.js* and answer in the space given.
+
+<a name="coderunner"></a>
+## Using the Code Runner
+### Calling the Given Unit Tests on The Written Code
+After writing the codes in the *"problem.js"* file, entering the directory code_runner and calling `node tap.js code_runner.js` on his command line, the student will see the following report in his CLI.<br>
+![Output](https://github.com/The-Last-Mile-JS/code-runner-student/blob/master/assets/Output.png)
+
+### Customizing the Unit Tests
+The student can go to *"code_runner/unit_test.js"* and modify two fields of `module.exports` object:
+1. test cases in the testCases field
+2. expected outputs in the answers field
