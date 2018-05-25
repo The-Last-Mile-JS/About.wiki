@@ -1,7 +1,7 @@
 ![For Students](https://img.shields.io/badge/For-Students-orange.svg)<br>
 The students interact with the coding system by:
-- [Solving Questions by Pulling the Questions and Pushing the Solutions](#solving-questions)
-- [Using the downloadable code runner](#coderunner)
+- [solving questions by pulling the questions and pushing the solutions](#solving-questions)
+- [using the downloadable code runner](#coderunner)
 
 ## Solving Questions
 ### First time using the system
@@ -57,6 +57,9 @@ Underneath the *Problems* folder, the subfolders are the topics of the questions
 - Do not remove the first line of the comment of the file.
 - Do not remove the `module.export` object, which is necessary for code-checking.
 - Follow the instruction in the *problem.js* and answer in the space given.
+
+### Scenarios in Pushing the Solutions
+1. When you create the branch for the first time and push your solutions to your remote branch, you will see an error ""
 
 <a name="coderunner"></a>
 ## Using the Code Runner
