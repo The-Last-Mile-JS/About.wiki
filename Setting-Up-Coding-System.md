@@ -1,7 +1,15 @@
+
 To set up the coding system, the three main steps are:
 - [setting up the Git server](#gitserver).
-- activating the Git update hook for checking students' submitted codes.
-- setting up folders that contain test cases.
+- [activating the Git update hook for checking students' submitted codes](#updatehook).
+- [setting up folders that contain test cases](#testcasesfolder).
 
 <a name="gitserver"></a>
 ## Setting up the Git Server 
+Assuming that you want to host the Git repository of coding problems on a server called *servername* that you have ssh access to, and you want to store the repo under the *Desktop/git_server* directory.
+```bash
+$ git clone https://github.com/The-Last-Mile-JS/Problems-Submissions.git # clone the repository
+$ git clone --bare Problems-Submissions Problems-Submissions.git  # create a bare repository
+$ mkdir git_server
+$ scp -r Problems-Submissions.git username@servername:Desktop/git_server # putting the bare repo to the server
+```
