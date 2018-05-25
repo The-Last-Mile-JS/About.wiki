@@ -1,8 +1,8 @@
-![Admin](https://img.shields.io/badge/For-admin-green.svg)
+![Admin](https://img.shields.io/badge/For-admin-green.svg)<br>
 To set up the coding system, the three main steps are:
 - [setting up the Git server](#gitserver).
 - [activating the Git update hook for checking students' submitted codes](#updatehook).
-- [setting up folders that contain test cases](#testcasesfolder).
+- [setting up backend code checker and folders that contain test cases](#testcasesfolder).
 
 <a name="gitserver"></a>
 ## Setting up the Git Server 
@@ -13,3 +13,12 @@ $ git clone --bare Problems-Submissions Problems-Submissions.git  # create a bar
 $ mkdir git_server
 $ scp -r Problems-Submissions.git username@servername:Desktop/git_server # putting the bare repo to the server
 ```
+
+<a name="updatehook"></a>
+## Activating the Git Update Hook for Checking Submitted Codes
+1. Replace the *update.sample* file in the Problems-Submissions.git/hooks folder with the [*update*](https://github.com/The-Last-Mile-JS/Server-side-update-hook/blob/master/update) file.
+2. Run `chmod 755 update` to make the *update* hook executable.
+
+<a name="testcasesfolder"></a>
+## Setting up Backend Code Checker and Folders that Contain Test Cases
+1. 
