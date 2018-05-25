@@ -24,9 +24,8 @@ $ scp -r Problems-Submissions.git username@servername:Desktop/git_server # putti
 ```bash
 # setting up backend code checker
 $ git clone https://github.com/The-Last-Mile-JS/Server-side-update-hook.git
-# assuming that the cloned Server-side-update-hook is in the same directory as git_server
-$ scp -r Server-side-update-hook/backend_code_runner git_server/Problems-Submissions.git #copy the backend_code_runner into the bare repo
+$ scp -r Server-side-update-hook/backend_code_runner git_server/Problems-Submissions.git # assuming that the cloned repository is in the same directory as git_server
 
 # setting up folders which contain test cases
 $ cd git_server/Problems-Submissions.git
-$ mkdir unit_tests
+$ mkdir unit_tests # all the unit tests are put into this folder
