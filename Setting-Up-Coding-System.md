@@ -33,7 +33,8 @@ $ mkdir unit_tests # all the unit tests are put into this folder
 
 ---
 The final git_server folder will have the following structure (modified/added files are bolded)
-/git_server
+```
+/git_server<br>
 |___/Problems-Submissions.git
     |____**/backend_code_runner**
          |____**backend_code_runner.js**
@@ -49,3 +50,4 @@ The final git_server folder will have the following structure (modified/added fi
     |____packed-refs
     |____/refs
     |____**/unit_tests**
+```
