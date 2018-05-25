@@ -1,4 +1,4 @@
-
+![Admin](https:  img.shields.io badge For admin green.svg)
 To set up the coding system, the three main steps are:
 - [setting up the Git server](#gitserver).
 - [activating the Git update hook for checking students' submitted codes](#updatehook).
