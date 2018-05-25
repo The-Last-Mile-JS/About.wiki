@@ -16,9 +16,17 @@ $ scp -r Problems-Submissions.git username@servername:Desktop/git_server # putti
 
 <a name="updatehook"></a>
 ## Activating the Git Update Hook for Checking Submitted Codes
-1. Replace the *update.sample* file in the Problems-Submissions.git/hooks folder with the [*update*](https://github.com/The-Last-Mile-JS/Server-side-update-hook/blob/master/update) file.
+1. Replace the *update.sample* file in the *git_server/Problems-Submissions.git/hooks* folder with the [*update*](https://github.com/The-Last-Mile-JS/Server-side-update-hook/blob/master/update) file.
 2. Run `chmod 755 update` to make the *update* hook executable.
 
 <a name="testcasesfolder"></a>
 ## Setting up Backend Code Checker and Folders that Contain Test Cases
-1. 
+```bash
+# setting up backend code checker
+$ git clone https://github.com/The-Last-Mile-JS/Server-side-update-hook.git
+# assuming that the cloned Server-side-update-hook is in the same directory as git_server
+$ scp -r Server-side-update-hook/backend_code_runner git_server/Problems-Submissions.git #copy the backend_code_runner into the bare repo
+
+# setting up folders which contain test cases
+$ cd git_server/Problems-Submissions.git
+$ mkdir unit_tests
