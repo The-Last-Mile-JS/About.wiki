@@ -5,8 +5,10 @@ To set up the coding system, the three main steps are:
 - [setting up backend code checker and folders that contain test cases](#testcasesfolder).
 
 After setting up the coding system, the admin needs to:
-- [put questions into the Git repository](#pushquestions)
+- [control access to branches](#access)
+- [create problems](#problems)
 - [create test cases for the questions in the backend and the downloadable code runner](#testcases)
+- [push questions into the Git repository](#pushquestions)
 
 <a name="gitserver"></a>
 ## Setting up the Git Server 
@@ -57,10 +59,12 @@ The final _git_server_ folder will have the following structure (only important 
          |____...(future test cases)
 ```
 ---
+<a name="access"></a>
+## Access to branches
 Git ssh server cannot restrict branch access. However, when the server is hosted on GitLab, the admin should restrict writing access of students to the `master` branch and the reading/writing access to other students' branches. In other words, the student can **only** pull from the `master` branch and pull/push to the branch with his name.<br>
 
 <a name="pushquestions"></a>
-## Admin uploading questions to the master branch
+## Admin pushing questions to the master branch
 ```bash
 $ git clone username@servername:Desktop/git_server/Problems-submissions.git admin
 $ cd admin
