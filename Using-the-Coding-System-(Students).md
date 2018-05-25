@@ -1,6 +1,6 @@
-![For Students](https://img.shields.io/badge/For-Students-orange.svg)
+![For Students](https://img.shields.io/badge/For-Students-orange.svg)<br>
 The students interact with the coding system by:
-- [Solving Questions by Pulling the Questions and Pushing the Solutions](#solvingquestions)
+- [Solving Questions by Pulling the Questions and Pushing the Solutions](#solving-questions)
 - [Using the downloadable code runner](#coderunner)
 
 ## Solving Questions
@@ -19,7 +19,7 @@ $ git push origin NAME
 ```
 
 ### Using the System for Subsequent Times
-The student fetches his branch and merge with `master` branch to update the problems. The early fetching-and-merging workflow is based on the assumption that the admin is not updating the questions when the students are working on the questions.
+The student fetches his branch and merge with `master` branch to update the problems. The early fetching-and-merging workflow is based on the assumption that the admin is not updating the questions on the `master` branch when the students are working on the questions.
 ```bash
 $ git clone username@servername:Desktop/git_server/Problems-submissions.git
 $ cd Problems-submissions
