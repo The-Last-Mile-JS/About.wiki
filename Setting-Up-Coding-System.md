@@ -29,3 +29,21 @@ $ scp -r Server-side-update-hook/backend_code_runner git_server/Problems-Submiss
 # setting up folders which contain test cases
 $ cd git_server/Problems-Submissions.git
 $ mkdir unit_tests # all the unit tests are put into this folder
+
+
+---
+The final git_server folder will have the following structure (modified files are bolded)
+/git_server
+|___/Problems-Submissions.git
+    |____/branches
+    |____config
+    |____description
+    |____HEAD
+    |____/hooks
+         |____update
+         |____...
+    |____/info
+    |____/objects
+    |____packed-refs
+    |____/refs
+    |____/unit_tests
